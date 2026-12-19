@@ -42,7 +42,7 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KDTW/observations/2026-12-18T20:00:00+00:00",
+    "id": "https://api.weather.gov/stations/KDTW/observations/2026-12-18T23:53:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -52,30 +52,37 @@
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KDTW/observations/2026-12-18T20:00:00+00:00",
+        "@id": "https://api.weather.gov/stations/KDTW/observations/2026-12-18T23:53:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
-            "value": 192
+            "value": 202
         },
         "station": "https://api.weather.gov/stations/KDTW",
         "stationId": "KDTW",
         "stationName": "Detroit, Detroit Metropolitan Wayne County Airport",
-        "provider": "ASOS-HFM",
+        "provider": "ASOS",
         "subProvider": "",
-        "timestamp": "2026-12-18T20:00:00+00:00",
-        "rawMessage": "",
-        "textDescription": "Cloudy",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium",
-        "presentWeather": [],
+        "timestamp": "2026-12-18T23:53:00+00:00",
+        "rawMessage": "KDTW 182353Z 27007KT 8SM -SN SCT012 BKN029 OVC075 00/M05 A3011 RMK AO2 SLP203 P0000 60000 T00001050 10011 20000 53010",
+        "textDescription": "Light Snow",
+        "icon": "https://api.weather.gov/icons/land/night/snow?size=medium",
+        "presentWeather": [
+            {
+                "intensity": "light",
+                "modifier": null,
+                "weather": "snow",
+                "rawString": "-SN"
+            }
+        ],
         "temperature": {
             "unitCode": "wmoUnit:degC",
-            "value": 1,
+            "value": 0,
             "qualityControl": "V"
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": -6,
+            "value": -5,
             "qualityControl": "V"
         },
         "windDirection": {
@@ -85,7 +92,7 @@
         },
         "windSpeed": {
             "unitCode": "wmoUnit:km_h-1",
-            "value": 18.504,
+            "value": 12.96,
             "qualityControl": "V"
         },
         "windGust": {
@@ -95,17 +102,17 @@
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 101828.7,
+            "value": 101970,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": null,
-            "qualityControl": "Z"
+            "value": 102030,
+            "qualityControl": "V"
         },
         "visibility": {
             "unitCode": "wmoUnit:m",
-            "value": 16093.44,
+            "value": 12870,
             "qualityControl": "C"
         },
         "maxTemperatureLast24Hours": {
@@ -116,19 +123,29 @@
             "unitCode": "wmoUnit:degC",
             "value": null
         },
+        "precipitationLastHour": {
+            "unitCode": "wmoUnit:mm",
+            "value": 0,
+            "qualityControl": "C"
+        },
         "precipitationLast3Hours": {
             "unitCode": "wmoUnit:mm",
             "value": null,
             "qualityControl": "Z"
         },
+        "precipitationLast6Hours": {
+            "unitCode": "wmoUnit:mm",
+            "value": 0,
+            "qualityControl": "C"
+        },
         "relativeHumidity": {
             "unitCode": "wmoUnit:percent",
-            "value": 59.550291042629,
+            "value": 69.058867777488,
             "qualityControl": "V"
         },
         "windChill": {
             "unitCode": "wmoUnit:degC",
-            "value": -3.742886925351667,
+            "value": -3.9925073542277776,
             "qualityControl": "V"
         },
         "heatIndex": {
@@ -140,7 +157,21 @@
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 1828.8
+                    "value": 370
+                },
+                "amount": "SCT"
+            },
+            {
+                "base": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 880
+                },
+                "amount": "BKN"
+            },
+            {
+                "base": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 2290
                 },
                 "amount": "OVC"
             }
