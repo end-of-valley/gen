@@ -42,50 +42,57 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KAEX/observations/2026-12-22T21:35:00+00:00",
+    "id": "https://api.weather.gov/stations/KAEX/observations/2026-12-23T01:54:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
         "coordinates": [
-            -92.56,
+            -92.55,
             31.33
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KAEX/observations/2026-12-22T21:35:00+00:00",
+        "@id": "https://api.weather.gov/stations/KAEX/observations/2026-12-23T01:54:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
-            "value": 25
+            "value": 27
         },
         "station": "https://api.weather.gov/stations/KAEX",
         "stationId": "KAEX",
         "stationName": "Alexandria, Alexandria International Airport",
-        "provider": "ASOS-HFM",
+        "provider": "ASOS",
         "subProvider": "",
-        "timestamp": "2026-12-22T21:35:00+00:00",
-        "rawMessage": "",
-        "textDescription": "Mostly Clear",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-        "presentWeather": [],
+        "timestamp": "2026-12-23T01:54:00+00:00",
+        "rawMessage": "KAEX 230154Z 30008KT 1 3/4SM VCTS +RA FEW007 BKN022 OVC055 19/18 A2963 RMK AO2 LTG DSNT ALQDS PRESRR P0002 T01890183",
+        "textDescription": "Heavy Rain",
+        "icon": "https://api.weather.gov/icons/land/night/rain?size=medium",
+        "presentWeather": [
+            {
+                "intensity": "heavy",
+                "modifier": null,
+                "weather": "rain",
+                "rawString": "+RA"
+            }
+        ],
         "temperature": {
             "unitCode": "wmoUnit:degC",
-            "value": 22,
+            "value": 18.9,
             "qualityControl": "V"
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": 18,
+            "value": 18.3,
             "qualityControl": "V"
         },
         "windDirection": {
             "unitCode": "wmoUnit:degree_(angle)",
-            "value": 160,
+            "value": 300,
             "qualityControl": "V"
         },
         "windSpeed": {
             "unitCode": "wmoUnit:km_h-1",
-            "value": 20.376,
+            "value": 14.76,
             "qualityControl": "V"
         },
         "windGust": {
@@ -95,7 +102,7 @@
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 100372.55,
+            "value": 100340,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
@@ -105,7 +112,7 @@
         },
         "visibility": {
             "unitCode": "wmoUnit:m",
-            "value": 16093.44,
+            "value": 2820,
             "qualityControl": "C"
         },
         "maxTemperatureLast24Hours": {
@@ -116,14 +123,24 @@
             "unitCode": "wmoUnit:degC",
             "value": null
         },
+        "precipitationLastHour": {
+            "unitCode": "wmoUnit:mm",
+            "value": 0.5,
+            "qualityControl": "C"
+        },
         "precipitationLast3Hours": {
+            "unitCode": "wmoUnit:mm",
+            "value": null,
+            "qualityControl": "Z"
+        },
+        "precipitationLast6Hours": {
             "unitCode": "wmoUnit:mm",
             "value": null,
             "qualityControl": "Z"
         },
         "relativeHumidity": {
             "unitCode": "wmoUnit:percent",
-            "value": 78.062863996432,
+            "value": 96.315121533507,
             "qualityControl": "V"
         },
         "windChill": {
@@ -133,16 +150,30 @@
         },
         "heatIndex": {
             "unitCode": "wmoUnit:degC",
-            "value": 22.293863671017778,
+            "value": null,
             "qualityControl": "V"
         },
         "cloudLayers": [
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 670.56
+                    "value": 210
                 },
                 "amount": "FEW"
+            },
+            {
+                "base": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 670
+                },
+                "amount": "BKN"
+            },
+            {
+                "base": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 1680
+                },
+                "amount": "OVC"
             }
         ]
     }
