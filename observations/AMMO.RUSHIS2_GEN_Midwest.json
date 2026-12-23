@@ -42,7 +42,7 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KFAM/observations/2026-12-23T01:56:00+00:00",
+    "id": "https://api.weather.gov/stations/KFAM/observations/2026-12-23T09:56:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -52,7 +52,7 @@
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KFAM/observations/2026-12-23T01:56:00+00:00",
+        "@id": "https://api.weather.gov/stations/KFAM/observations/2026-12-23T09:56:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
@@ -63,11 +63,18 @@
         "stationName": "Farmington Airport",
         "provider": "OTHER-MTR",
         "subProvider": "",
-        "timestamp": "2026-12-23T01:56:00+00:00",
-        "rawMessage": "KFAM 230156Z AUTO 16011G19KT 10SM BKN010 OVC023 12/12 A2966 RMK AO2 RAE25 CIG 008V015 SLP053 P0001 T01220117 $",
-        "textDescription": "Cloudy",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium",
-        "presentWeather": [],
+        "timestamp": "2026-12-23T09:56:00+00:00",
+        "rawMessage": "KFAM 230956Z AUTO 22007KT 8SM -RA BKN004 BKN015 OVC090 12/12 A2952 RMK AO2 LTG DSNT SE AND S RAB16 CIG 003V008 SLP004 P0007 T01220122 $",
+        "textDescription": "Light Rain",
+        "icon": "https://api.weather.gov/icons/land/night/rain?size=medium",
+        "presentWeather": [
+            {
+                "intensity": "light",
+                "modifier": null,
+                "weather": "rain",
+                "rawString": "-RA"
+            }
+        ],
         "temperature": {
             "unitCode": "wmoUnit:degC",
             "value": 12.2,
@@ -75,37 +82,37 @@
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": 11.7,
+            "value": 12.2,
             "qualityControl": "V"
         },
         "windDirection": {
             "unitCode": "wmoUnit:degree_(angle)",
-            "value": 160,
+            "value": 220,
             "qualityControl": "V"
         },
         "windSpeed": {
             "unitCode": "wmoUnit:km_h-1",
-            "value": 20.52,
+            "value": 12.96,
             "qualityControl": "V"
         },
         "windGust": {
             "unitCode": "wmoUnit:km_h-1",
-            "value": 35.28,
-            "qualityControl": "S"
+            "value": null,
+            "qualityControl": "Z"
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 100440,
+            "value": 99970,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 100530,
+            "value": 100040,
             "qualityControl": "V"
         },
         "visibility": {
             "unitCode": "wmoUnit:m",
-            "value": 16090,
+            "value": 12870,
             "qualityControl": "C"
         },
         "maxTemperatureLast24Hours": {
@@ -118,7 +125,7 @@
         },
         "precipitationLastHour": {
             "unitCode": "wmoUnit:mm",
-            "value": 0.3,
+            "value": 1.8,
             "qualityControl": "C"
         },
         "precipitationLast3Hours": {
@@ -133,7 +140,7 @@
         },
         "relativeHumidity": {
             "unitCode": "wmoUnit:percent",
-            "value": 96.759606973144,
+            "value": 100,
             "qualityControl": "V"
         },
         "windChill": {
@@ -150,14 +157,21 @@
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 300
+                    "value": 120
                 },
                 "amount": "BKN"
             },
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 700
+                    "value": 460
+                },
+                "amount": "BKN"
+            },
+            {
+                "base": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 2740
                 },
                 "amount": "OVC"
             }
